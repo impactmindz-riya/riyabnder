@@ -209239,7 +209239,7 @@ var render = function () {
         [
           _c("v-col", { attrs: { cols: "6" } }, [
             _c("h5", { staticClass: "cblu" }, [
-              _c("span", { staticClass: "bbred" }, [_vm._v("Riya Test")]),
+              _c("span", { staticClass: "bbred" }, [_vm._v("Popular")]),
             ]),
           ]),
           _vm._v(" "),

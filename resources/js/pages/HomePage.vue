@@ -2,7 +2,7 @@
     <v-container>
         <v-row>
            <v-col cols="6">
-                <h5 class="cblu"><span class="bbred">Riya Test</span></h5>
+                <h5 class="cblu"><span class="bbred">Popular</span></h5>
             </v-col>
             <v-col cols="6" class="text-end">
                 <a href="/category/all" class="h5 cblu text-end">All</a>
